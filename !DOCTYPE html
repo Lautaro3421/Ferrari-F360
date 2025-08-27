@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ferrari F360</title>
+</head>
+<body>
+<h1>Bienvenido</h1>
+
+<h1>La Ferrari F360 es un automovil deportivo producido por el fabricante italiano Ferrari se produjo de 1999 A 2005. Tiene un V8 a 90° de 3586 cm³ de 3.6L, tiene una distribucion de doble DOHC arbol de levas y 5 valvulas por cilindro, 40 en total y distribucion de valvulas variables que eso hace que produja la potencia maxima de 400 CV (395 HP/Caballos),</h1>
+
+<h1>Sistema de frenos</h1>
+
+<h1>Su sistema de frenos se compone de discos ventilados Brembos de 330 mm que son 13.0 pulgadas de diametro E Abs en las cuatro ruedas eso permite que pueda pasar mas de 124 mph/200 kmh a 0 en 144 metros, o 5.1 Segundos</h1>
+
+<h1>La caja de cambios es de seis velocidades tiene la rejilla guia caracteristicas de los ferrari, O la Opcion F1</h1>
+
+<h1>Fotos:</h1>
+
+<img src="img/imagen1.webp">
+<img src="img/Imagen2">
+<img src="img/Imagen3">
+
+
+
+</body>
+</html>
